@@ -18,7 +18,7 @@
 #️⃣ setup instructions
      
      1️⃣  clone the repository
-          git clone https://github.com/abhishek4040/Heart_Disease_Prediction.git
+          git clone https://github.com/rahulpatted3017/Heart_Disease_Prediction.git
           cd Heart_Disease_prediction
 
      2️⃣  create a virtual environment
